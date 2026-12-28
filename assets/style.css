@@ -83,6 +83,13 @@ nav.top a {
 
 nav.top a:hover, nav.top a[aria-current="page"] { color: var(--brand); font-weight: 550; }
 
+.languages { margin: 10px 2px 0; font-size: 13px; color: var(--soft); }
+.languages a { color: var(--muted); text-decoration: none; }
+.languages a[aria-current="true"] { color: var(--brand); font-weight: 600; }
+
+html:lang(ja) body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; }
+html:lang(en) body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; }
+
 main { padding: 26px 0 56px; }
 
 .hero {
